@@ -23,8 +23,8 @@
   <a href="https://instagram.com/magoma.39">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram">
   </a>
-  <a href="https://magoma.me">
-    <img src="https://img.shields.io/badge/Portfolio-magoma.me-00d4ff?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio">
+  <a href="https://magoma.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-magoma.vercel.app-00d4ff?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
   <a href="mailto:ma.gomaa394@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email">
